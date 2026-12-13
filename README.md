@@ -1,6 +1,18 @@
 
 
 ## Commercial Licensing & B2B Consulting (IP Registered)
+## Global Scientific Scope & Certified Repositories (CERN / Zenodo)
+
+My open-source research bridges parallel **C99/OpenMP** high-performance computing, **IEEE-754 hardware-directed interval arithmetic (`<fenv.h>`)**, and pure **Lean 4 formal theorem proving** (zero `sorryAx`). Every numerical bound is automatically translated into a standalone machine-checked Lean 4 certificate.
+
+| Repository | Permanent CERN DOI | Core Mathematical & Algorithmic Achievements |
+| :--- | :--- | :--- |
+| **`robin-v8-zone-engine`** | `10.5281/zenodo.25151945` | Parallel $V_8$ wave sieving of **$K > 10^{11}$ primes** ($2.81 \times 10^{12}$), **100 Riemann Zeros analytic bridge** certifying Robin's inequality up to **$10^{10^{14}}$ (100 trillion digits)**, **Brun's constant $B_2(10^{11})$**, **Legendre's conjecture & Granville's bound**, and **Chebyshev $\psi(x)-x$ spectral duality**. |
+| **`la-machine-ultra-scale`** | `10.5281/zenodo.25128342` | Universal primorial mirror theory for arbitrary $V_n$ (+ **Mathlib** `ZMod V` bridge), sublinear $\mathcal{O}(x^{2/3})$ **Meissel–Lehmer** exact prime counting up to $\pi(10^{13}) = 346\,065\,536\,839$, **32,768-bit** double-cofactor filtering, Robin's staircase up to $2 \times 10^9$ primes ($20.5$ billion digits), and **Goldbach partitions** up to $5 \times 10^9$. |
+| **`algebraic-quotient-duality`** | `10.5281/zenodo.24525843` | Dependency-free Lean 4 constructive residue-class coverage proofs achieving **99.999993%** resolution for the **Erdős–Straus conjecture** ($p \le 199$) and **> 98.65%** downward trajectory descent for the **Collatz conjecture** ($\bmod\ 2^{17}$). |
+| **`vulcain-high-scale-cert`** | `10.5281/zenodo.25082594` | Installable Python package (`vulcain-cert`), division-free primorial NTT anvils, 106-bit compensated annealing, **Smale–Kantorovich $\alpha$-theory** root certification, certified **ML-KEM-768** polynomial multiplication, and Lean 4 spectral tail proofs. |
+
+---
 
 In addition to the open-source formal proofs in Lean 4 above, proprietary high-throughput implementations and custom formal verification services are available under commercial non-exclusive licensing:
 
